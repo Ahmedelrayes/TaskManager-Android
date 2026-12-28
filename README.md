@@ -1,5 +1,9 @@
 # TaskManager (Android)
 
+## 📥 تحميل التطبيق مباشرة (Download APK)
+
+**[اضغط هنا لتحميل TaskManager-v1.0.0.apk (18 MB)](https://github.com/Ahmedelrayes/TaskManager-Android/raw/main/release/TaskManager-v1.0.0.apk)**
+
 تطبيق أندرويد مفتوح المصدر لمراقبة موارد الجهاز وإدارة العمليات — جميع المميزات مفتوحة ومجانية بالكامل بدون أي إعلانات أو قفل Pro.
 
 Open-source native Android Task Manager built with **Kotlin**, **Jetpack Compose**, **Material 3**, and **Shizuku** — all monitoring features 100% unlocked.

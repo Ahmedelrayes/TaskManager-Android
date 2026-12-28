@@ -9,6 +9,7 @@ captures/
 .externalNativeBuild/
 .cxx/
 *.apk
+!release/TaskManager-v1.0.0.apk
 *.aab
 *.keystore
 *.jks
