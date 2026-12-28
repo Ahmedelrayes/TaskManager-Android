@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskManager</string>
+    <string name="overlay_channel_name">النافذة العائمة لمراقبة الأداء</string>
+    <string name="overlay_channel_desc">تعرض استهلاك المعالج والرام والشبكة وحرارة البطارية فوق التطبيقات</string>
+    <string name="alerts_channel_name">تنبيهات الأداء</string>
+    <string name="alerts_channel_desc">تنبهك عند ارتفاع استهلاك المعالج أو الرام أو حرارة البطارية</string>
+    <string name="overlay_stop">إيقاف</string>
+    <string name="overlay_notification_title">النافذة العائمة نشطة</string>
+    <string name="overlay_notification_text">اضغط لفتح التطبيق أو إيقاف النافذة</string>
+</resources>
